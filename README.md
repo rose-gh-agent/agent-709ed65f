@@ -1,0 +1,2 @@
+# agent-709ed65f
+Auto-created workspace for Rose Labs agent
